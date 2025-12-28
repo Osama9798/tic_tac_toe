@@ -1,0 +1,42 @@
+.game-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: center;
+  align-items: center;
+}
+.header-container,
+.footer-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.tiles-container {
+  display: grid;
+  grid-template-columns: repeat(3, 200px);
+  grid-template-rows: repeat(3, 200px);
+  justify-content: center;
+  align-items: center;
+}
+.tiles {
+  height: 200px;
+  outline: 1px solid white;
+  background-color: lightblue;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  font-size: 3em;
+  color: rgb(82, 82, 82);
+}
+.tiles:hover {
+  cursor: pointer;
+  opacity: 50%;
+}
+.display-x {
+  background-color: blue;
+  color: white;
+}
+.display-o {
+  background-color: red;
+  color: white;
+}
